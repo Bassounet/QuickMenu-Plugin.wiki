@@ -1,17 +1,7 @@
-# QuickMenu
+# Quick Menu Documentation
 
-The graph-powered radial menu for Unreal Engine.
+The full documentation has moved to **[docs.quickmenuplugin.com](https://docs.quickmenuplugin.com)**.
 
-Available on the [FAB Marketplace](https://www.fab.com)
-
-## Documentation
-
-- [Getting Started](Getting-Started) -- Installation and first steps
-- [Action Reference](Action-Reference) -- Complete list of all action node types
-- [FAQ](FAQ) -- Frequently asked questions
-
-## Links
-
-- [Website](https://quickmenuplugin.com)
-- [Discord](https://discord.gg/bThEnFzy)
-- [GitHub Issues](https://github.com/Bassounet/QuickMenu-Plugin/issues) -- Bug reports & feature requests
+- [Getting Started](https://docs.quickmenuplugin.com/getting-started/installation/)
+- [Node Reference](https://docs.quickmenuplugin.com/nodes/structural/)
+- [Troubleshooting](https://docs.quickmenuplugin.com/troubleshooting/common-issues/)
